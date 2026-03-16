@@ -1,0 +1,157 @@
+@media (max-width: 685px) {
+  .header__items {
+    nav {
+      display: none;
+    }
+
+    .icons {
+      .trash {
+        display: none;
+      }
+    }
+  }
+
+  .menu {
+    display: block;
+  }
+}
+
+@media (max-width:900px) {
+
+  .sectionitems {
+    flex-direction: column;
+  }
+}
+
+@media (max-width:440px) {
+  .sectionitems {
+
+    .IKIGAI {
+
+      h5 {
+        font-size: 14px;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+
+      .serocher {
+        font-size: 16px;
+      }
+
+      .footerpp {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+@media (max-width:980px) {
+
+  .top {
+    display: none;
+  }
+
+  .logotip {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width:1350px) {
+
+  .sectionitems3 {
+    flex-direction: column;
+  }
+}
+
+@media (max-width:1220px) {
+
+  .sectionitems4 {
+    flex-direction: column;
+    gap: 16px;
+
+    .EXCLUSIVE {
+
+      p {
+        color: #5F6980;
+      }
+    }
+  }
+}
+
+@media (max-widht:900px) {
+
+  .sectionitems5 {
+    flex-direction: column;
+  }
+}
+
+@media (max-width:850px) {
+  .sectionitems5 {
+
+    .pismo {
+
+      .imgpismo {
+
+        p {
+          display: none;
+        }
+
+        .mobil {
+          display: block;
+        }
+      }
+
+      button {
+        display: none;
+      }
+    }
+
+    .Signup {
+      display: block;
+    }
+  }
+}
+
+@media (max-widht:750px) {
+
+  .footeritems {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width:700px) {
+  .footeritems {
+
+    .clonify {
+
+      .messendg {
+        display: none;
+      }
+    }
+
+    .navitems {
+      
+      .Product {
+        display: none;
+      }
+
+      .scelet {
+        display: block;
+      }
+    }
+  }
+}
+@media (max-width: 700px) {
+
+  .laung {
+    flex-direction: column-reverse;
+
+    .messendgg {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+}
